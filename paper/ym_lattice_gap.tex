@@ -57,6 +57,10 @@ def HasGap (T : H →L[ℝ] H) (m : ℝ) : Prop :=
     ⟪T f, f⟫_ℝ ≤ Real.exp (-m) * ‖T‖ * ‖f‖ ^ 2
 \end{lean}
 
+For $\beta\ge0$ the operator is symmetric and positive (\code{Tphys_posSymm}). Hence, by the min--max
+principle, \code{HasGap} says that $\|T\|$ is a simple isolated eigenvalue and that the rest of the
+spectrum lies in $[0,e^{-m}\|T\|]$. This last step is standard and is not part of the Lean statement.
+
 \section{Results}
 Throughout, $N\ge3$ and $\beta\ge0$ unless said otherwise.
 

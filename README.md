@@ -26,10 +26,12 @@ The exact hypotheses are in the paper and in the Lean files under `YmProof/N2/`.
 
 ```
 lake exe cache get
-lake build YmProof.N2.YM_Thick
+lake build
 ```
 
-`YM_Thick` imports the modules behind the three statements above.
+The default target includes `YmProof/Check.lean`, which prints the axioms used by the statements cited
+in the paper. Only `propext`, `Classical.choice` and `Quot.sound` should appear. Other folders hold
+earlier versions and are not part of the default target.
 
 ## Third-party code
 
