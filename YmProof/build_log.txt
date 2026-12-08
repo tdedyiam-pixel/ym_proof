@@ -1,0 +1,2035 @@
+⚠ [18250/18293] Replayed YmProof.YM_Lattice_Measure
+warning: YmProof/YM_Lattice_Measure.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: YmProof/YM_Lattice_Measure.lean:3:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open MeasureTheory`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: YmProof/YM_Lattice_Measure.lean:40:20: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: YmProof/YM_Lattice_Measure.lean:42:20: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: YmProof/YM_Lattice_Measure.lean:37:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: YmProof/YM_Lattice_Measure.lean:50:0: automatically included section variable(s) unused in theorem `YM.boltz_pos`:
+  [TopologicalSpace G]
+  [IsTopologicalGroup G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace G] [IsTopologicalGroup G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Lattice_Measure.lean:99:20: `MeasureTheory.Measure.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  M̵e̵a̵s̵u̵r̵e̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: YmProof/YM_Lattice_Measure.lean:121:8: The instance assumption `[IsTopologicalGroup ↥SU2]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : IsTopologicalGroup ↥SU2 := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: YmProof/YM_Lattice_Measure.lean:121:8: The instance assumption `[CompactSpace ↥SU2]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : CompactSpace ↥SU2 := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: YmProof/YM_Lattice_Measure.lean:121:8: The instance assumption `[SecondCountableTopology ↥SU2]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : SecondCountableTopology ↥SU2 := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: YmProof/YM_Lattice_Measure.lean:121:8: There exists a global instance of type class `MeasurableSpace ↥SU2`.
+Please rely on this instance and remove the `[MeasurableSpace ↥SU2]` assumption.
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: YmProof/YM_Lattice_Measure.lean:130:6: '' starts on column 6, but all commands should start at the beginning of the line.
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+⚠ [18251/18293] Ran YmProof.YM_Lattice_Measure:irArts
+warning: YmProof/YM_Lattice_Measure.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18293] Replayed YmProof.YM_SU2_Instances
+warning: YmProof/YM_SU2_Instances.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: YmProof/YM_SU2_Instances.lean:4:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open Topology`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: YmProof/YM_SU2_Instances.lean:74:6: '' starts on column 6, but all commands should start at the beginning of the line.
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+⚠ [18253/18293] Ran YmProof.YM_SU2_Instances:irArts
+warning: YmProof/YM_SU2_Instances.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18293] Replayed YmProof.YM_Haar_SU2
+warning: YmProof/YM_Haar_SU2.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: YmProof/YM_Haar_SU2.lean:5:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open MeasureTheory MeasureTheory.Measure TopologicalSpace`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: YmProof/YM_Haar_SU2.lean:36:92: '' starts on column 92, but all commands should start at the beginning of the line.
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+⚠ [18255/18293] Ran YmProof.YM_Haar_SU2:irArts
+warning: YmProof/YM_Haar_SU2.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18256/18293] Replayed YmProof.YM_Kernel_PosDef
+warning: YmProof/YM_Kernel_PosDef.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: YmProof/YM_Kernel_PosDef.lean:4:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open Filter Topology`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: YmProof/YM_Kernel_PosDef.lean:132:19: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Kernel_PosDef.lean:132:19: Unused tactic linter: `(rw [mul_pow]; ring)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Kernel_PosDef.lean:139:10: Unused tactic linter: `exact NormedSpace.expSeries_div_hasSum_exp ℝ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Kernel_PosDef.lean:209:6: '' starts on column 6, but all commands should start at the beginning of the line.
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+⚠ [18257/18293] Ran YmProof.YM_Kernel_PosDef:irArts
+warning: YmProof/YM_Kernel_PosDef.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18258/18293] Replayed YmProof.YM_Integral_PSD
+warning: YmProof/YM_Integral_PSD.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: YmProof/YM_Integral_PSD.lean:7:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open MeasureTheory Filter Topology`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: YmProof/YM_Integral_PSD.lean:251:6: '' starts on column 6, but all commands should start at the beginning of the line.
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+⚠ [18259/18293] Ran YmProof.YM_Integral_PSD:irArts
+warning: YmProof/YM_Integral_PSD.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18293] Replayed YmProof.YM_Reflection_Positivity
+warning: YmProof/YM_Reflection_Positivity.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: YmProof/YM_Reflection_Positivity.lean:3:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open InnerProductSpace`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: YmProof/YM_Reflection_Positivity.lean:115:3: '' starts on column 3, but all commands should start at the beginning of the line.
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+⚠ [18261/18293] Ran YmProof.YM_Reflection_Positivity:irArts
+warning: YmProof/YM_Reflection_Positivity.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18293] Replayed YmProof.YM_Transfer_RP
+warning: YmProof/YM_Transfer_RP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: YmProof/YM_Transfer_RP.lean:5:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open InnerProductSpace`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: YmProof/YM_Transfer_RP.lean:53:6: '' starts on column 6, but all commands should start at the beginning of the line.
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+⚠ [18263/18293] Ran YmProof.YM_Transfer_RP:irArts
+warning: YmProof/YM_Transfer_RP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18293] Replayed YmProof.YM_Slice_Transfer
+warning: YmProof/YM_Slice_Transfer.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: YmProof/YM_Slice_Transfer.lean:6:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open InnerProductSpace`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: YmProof/YM_Slice_Transfer.lean:112:6: '' starts on column 6, but all commands should start at the beginning of the line.
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+⚠ [18265/18293] Ran YmProof.YM_Slice_Transfer:irArts
+warning: YmProof/YM_Slice_Transfer.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18293] Replayed YmProof.YM_Physical_Transfer
+warning: YmProof/YM_Physical_Transfer.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: YmProof/YM_Physical_Transfer.lean:5:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open MeasureTheory InnerProductSpace`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: YmProof/YM_Physical_Transfer.lean:18:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Physical_Transfer.lean:19:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Physical_Transfer.lean:20:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Physical_Transfer.lean:18:6: Unused tactic linter: `exact MemLp.integrable one_le_two (Lp.memLp f)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Physical_Transfer.lean:19:6: Unused tactic linter: `exact (Lp.memℒp f).integrable one_le_two` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Physical_Transfer.lean:20:6: Unused tactic linter: `exact Memℒp.integrable one_le_two (Lp.memℒp f)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Physical_Transfer.lean:70:6: '' starts on column 6, but all commands should start at the beginning of the line.
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+⚠ [18267/18293] Ran YmProof.YM_Physical_Transfer:irArts
+warning: YmProof/YM_Physical_Transfer.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18293] Replayed YmProof.YM_Slice_Weight
+warning: YmProof/YM_Slice_Weight.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: YmProof/YM_Slice_Weight.lean:5:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open MeasureTheory`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: YmProof/YM_Slice_Weight.lean:147:6: '' starts on column 6, but all commands should start at the beginning of the line.
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+⚠ [18269/18293] Ran YmProof.YM_Slice_Weight:irArts
+warning: YmProof/YM_Slice_Weight.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18270/18293] Replayed YmProof.YM_Concrete_Transfer
+warning: YmProof/YM_Concrete_Transfer.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: YmProof/YM_Concrete_Transfer.lean:4:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open MeasureTheory InnerProductSpace`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: YmProof/YM_Concrete_Transfer.lean:14:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: YmProof/YM_Concrete_Transfer.lean:21:0: automatically included section variable(s) unused in theorem `YM.ae_fst'`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Concrete_Transfer.lean:75:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: YmProof/YM_Concrete_Transfer.lean:77:25: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: YmProof/YM_Concrete_Transfer.lean:78:5: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: YmProof/YM_Concrete_Transfer.lean:127:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: YmProof/YM_Concrete_Transfer.lean:255:6: '' starts on column 6, but all commands should start at the beginning of the line.
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+⚠ [18271/18293] Ran YmProof.YM_Concrete_Transfer:irArts
+warning: YmProof/YM_Concrete_Transfer.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18272/18293] Replayed YmProof.YM_Stage7_Complete
+warning: YmProof/YM_Stage7_Complete.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: YmProof/YM_Stage7_Complete.lean:4:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open MeasureTheory InnerProductSpace`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18273/18293] Ran YmProof.YM_Stage7_Complete:irArts
+warning: YmProof/YM_Stage7_Complete.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18274/18293] Replayed YmProof.YM_Gauge_Projection
+warning: YmProof/YM_Gauge_Projection.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: YmProof/YM_Gauge_Projection.lean:4:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open MeasureTheory InnerProductSpace`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: YmProof/YM_Gauge_Projection.lean:11:8: The instance assumption `[haarSU2.IsMulRightInvariant]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : haarSU2.IsMulRightInvariant := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: YmProof/YM_Gauge_Projection.lean:21:18: The instance assumption `[haarSU2.IsMulRightInvariant]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : haarSU2.IsMulRightInvariant := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: YmProof/YM_Gauge_Projection.lean:26:18: The instance assumption `[haarSU2.IsMulRightInvariant]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : haarSU2.IsMulRightInvariant := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: YmProof/YM_Gauge_Projection.lean:31:8: The instance assumption `[haarSU2.IsMulRightInvariant]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : haarSU2.IsMulRightInvariant := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: YmProof/YM_Gauge_Projection.lean:34:8: The instance assumption `[haarSU2.IsMulRightInvariant]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : haarSU2.IsMulRightInvariant := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: YmProof/YM_Gauge_Projection.lean:41:0: The instance assumption `[haarSU2.IsMulRightInvariant]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : haarSU2.IsMulRightInvariant := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: YmProof/YM_Gauge_Projection.lean:46:18: The instance assumption `[haarSU2.IsMulRightInvariant]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : haarSU2.IsMulRightInvariant := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: YmProof/YM_Gauge_Projection.lean:50:8: The instance assumption `[haarSU2.IsMulRightInvariant]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : haarSU2.IsMulRightInvariant := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: YmProof/YM_Gauge_Projection.lean:54:8: The instance assumption `[haarSU2.IsMulRightInvariant]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : haarSU2.IsMulRightInvariant := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: YmProof/YM_Gauge_Projection.lean:57:8: The instance assumption `[haarSU2.IsMulRightInvariant]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : haarSU2.IsMulRightInvariant := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: YmProof/YM_Gauge_Projection.lean:60:8: The instance assumption `[haarSU2.IsMulRightInvariant]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : haarSU2.IsMulRightInvariant := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: YmProof/YM_Gauge_Projection.lean:64:18: The instance assumption `[haarSU2.IsMulRightInvariant]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : haarSU2.IsMulRightInvariant := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: YmProof/YM_Gauge_Projection.lean:68:8: The instance assumption `[haarSU2.IsMulRightInvariant]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : haarSU2.IsMulRightInvariant := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: YmProof/YM_Gauge_Projection.lean:72:8: The instance assumption `[haarSU2.IsMulRightInvariant]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : haarSU2.IsMulRightInvariant := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: YmProof/YM_Gauge_Projection.lean:82:6: '' starts on column 6, but all commands should start at the beginning of the line.
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+⚠ [18275/18293] Ran YmProof.YM_Gauge_Projection:irArts
+warning: YmProof/YM_Gauge_Projection.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18276/18293] Replayed YmProof.YM_Haar_RightInv
+warning: YmProof/YM_Haar_RightInv.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: YmProof/YM_Haar_RightInv.lean:4:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open MeasureTheory`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: YmProof/YM_Haar_RightInv.lean:11:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: YmProof/YM_Haar_RightInv.lean:13:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: YmProof/YM_Haar_RightInv.lean:15:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: YmProof/YM_Haar_RightInv.lean:21:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Haar_RightInv.lean:20:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: YmProof/YM_Haar_RightInv.lean:24:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: YmProof/YM_Haar_RightInv.lean:26:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [18277/18293] Ran YmProof.YM_Haar_RightInv:irArts
+warning: YmProof/YM_Haar_RightInv.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18278/18293] Replayed YmProof.YM_Gap
+warning: YmProof/YM_Gap.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: YmProof/YM_Gap.lean:4:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open MeasureTheory InnerProductSpace`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: YmProof/YM_Gap.lean:27:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Gap.lean:43:16: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: YmProof/YM_Gap.lean:27:8: Unused tactic linter: `(show Measurable (fun _ : X × X => (1 : ℝ)); exact measurable_const)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Gap.lean:43:16: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Gap.lean:54:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Gap.lean:54:6: Unused tactic linter: `exact Lp.coeFn_const (p := 2) (μ := μSlice L) (c := (1 : ℝ))` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Gap.lean:63:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Gap.lean:64:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Gap.lean:63:6: Unused tactic linter: `(rw [hx]; simp)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Gap.lean:64:6: Unused tactic linter: `simp [hx, inner]` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Gap.lean:73:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Gap.lean:73:6: Unused tactic linter: `(rw [integral_const]; simp)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Gap.lean:87:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Gap.lean:87:6: Unused tactic linter: `simpa [Uop] using h` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Gap.lean:98:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Gap.lean:98:8: Unused tactic linter: `exact (measurePreserving_gact g).quasiMeasurePreserving.ae_eq_comp h2` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Gap.lean:119:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Gap.lean:120:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Gap.lean:119:6: Unused tactic linter: `exact Submodule.norm_starProjection_apply_le f` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Gap.lean:120:6: Unused tactic linter: `exact (invSub L).norm_starProjection_apply_le f` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Gap.lean:127:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Gap.lean:127:8: Unused tactic linter: `simp [Tphys]` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Gap.lean:236:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Gap.lean:236:6: Unused tactic linter: `simp` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Gap.lean:246:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: YmProof/YM_Gap.lean:247:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: YmProof/YM_Gap.lean:268:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Gap.lean:268:6: Unused tactic linter: `simp [Fintype.card_prod]` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Gap.lean:295:16: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Gap.lean:301:16: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Gap.lean:295:16: Unused tactic linter: `simp` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Gap.lean:301:16: Unused tactic linter: `simp` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Gap.lean:330:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Gap.lean:330:10: Unused tactic linter: `exact Fintype.card_pos_iff.mpr ⟨fun _ => ⟨0, Nat.pos_of_neZero L⟩⟩` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: YmProof/YM_Gap.lean:350:0: 'YM.gap_beta_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YmProof/YM_Gap.lean:351:0: 'YM.gap_small_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18279/18293] Ran YmProof.YM_Gap:irArts
+warning: YmProof/YM_Gap.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18280/18293] Replayed YmProof.YM_Trace
+warning: YmProof/YM_Trace.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: YmProof/YM_Trace.lean:4:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open MeasureTheory InnerProductSpace`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: YmProof/YM_Trace.lean:59:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Trace.lean:59:6: Unused tactic linter: `simp [tplaq, plaq3, tshift, uSlice]` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Trace.lean:66:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Trace.lean:66:6: Unused tactic linter: `simp [tplaq, tshift, gact, gSlice, uSlice]` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Trace.lean:82:40: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: YmProof/YM_Trace.lean:82:49: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: YmProof/YM_Trace.lean:82:4: This simp argument is unused:
+  lt_self_iff_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [e1, halfReTr_temporal, tplaq_spatial, Fin.succ_pos, Fin.succ_lt_succ_iff, Fin.not_lt_zero, if_true,
+    if_false, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: YmProof/YM_Trace.lean:121:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: YmProof/YM_Trace.lean:112:11: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: YmProof/YM_Trace.lean:120:2: `simp [Finset.sum_const]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: YmProof/YM_Trace.lean:120:2: Try this:
+  [apply] simp only [Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul, sub_right_inj]
+info: YmProof/YM_Trace.lean:122:2: `exact (Finset.mul_sum Finset.univ _ β).symm`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 120!
+warning: YmProof/YM_Trace.lean:112:11: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Trace.lean:213:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Trace.lean:216:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Trace.lean:213:10: Unused tactic linter: `simp [e1, e2, e3, σ, tlinkEquiv, sliceSplit, uSlice, MeasurableEquiv.curry]` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Trace.lean:216:10: Unused tactic linter: `simp [e1, e2, e3, σ, tlinkEquiv, sliceSplit, gSlice, MeasurableEquiv.curry]` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Trace.lean:260:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Trace.lean:277:0: Please, add a comment explaining the need for modifying the maxHeartbeat limit, as in
+set_option maxHeartbeats 1000000 in
+-- reason for change
+...
+
+Note: This linter can be disabled with `set_option linter.style.maxHeartbeats false`
+warning: YmProof/YM_Trace.lean:335:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Trace.lean:335:6: Unused tactic linter: `simp [mul_assoc]` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Trace.lean:375:0: automatically included section variable(s) unused in theorem `YM.gauge_inv_embedding`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Trace.lean:378:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Trace.lean:378:6: Unused tactic linter: `exact (MeasurableEquiv.inv (SliceGauge L)).measurableEmbedding` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Trace.lean:380:0: automatically included section variable(s) unused in theorem `YM.gauge_mul_left_embedding`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Trace.lean:384:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Trace.lean:384:6: Unused tactic linter: `exact (MeasurableEquiv.mulLeft h).measurableEmbedding` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Trace.lean:388:0: Please, add a comment explaining the need for modifying the maxHeartbeat limit, as in
+set_option maxHeartbeats 1000000 in
+-- reason for change
+...
+
+Note: This linter can be disabled with `set_option linter.style.maxHeartbeats false`
+warning: YmProof/YM_Trace.lean:493:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Trace.lean:493:6: Unused tactic linter: `simpa [Uop] using
+  LinearIsometry.inner_map_map (Lp.compMeasurePreservingₗᵢ ℝ (gact h) (measurePreserving_gact h)) a
+    b` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Trace.lean:512:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Trace.lean:570:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: YmProof/YM_Trace.lean:624:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Trace.lean:649:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Trace.lean:574:5: Variable name `hf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: YmProof/YM_Trace.lean:669:12: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Trace.lean:636:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: YmProof/YM_Trace.lean:669:12: Unused tactic linter: `(rw [integral_const]; simp)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Trace.lean:677:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Trace.lean:677:8: Unused tactic linter: `simp [Tphys]` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Trace.lean:685:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Trace.lean:743:0: Please, add a comment explaining the need for modifying the maxHeartbeat limit, as in
+set_option maxHeartbeats 1000000 in
+-- reason for change
+...
+
+Note: This linter can be disabled with `set_option linter.style.maxHeartbeats false`
+warning: YmProof/YM_Trace.lean:784:0: automatically included section variable(s) unused in theorem `YM.GoodK.kcomp`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Trace.lean:810:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: YmProof/YM_Trace.lean:846:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Trace.lean:871:8: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Trace.lean:878:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Trace.lean:896:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Trace.lean:940:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Trace.lean:930:0: automatically included section variable(s) unused in theorem `YM.integral_split_last`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Trace.lean:956:36: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Trace.lean:956:32: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Trace.lean:956:36: Unused tactic linter: `rfl` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Trace.lean:980:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Trace.lean:993:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Trace.lean:989:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: YmProof/YM_Trace.lean:996:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: YmProof/YM_Trace.lean:989:25: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Trace.lean:996:26: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Trace.lean:1025:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Trace.lean:1028:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Trace.lean:1045:0: automatically included section variable(s) unused in theorem `YM.inner_Lp_eq`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Trace.lean:1051:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Trace.lean:1050:24: Unused tactic linter: there are no goals left for `done`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Trace.lean:1051:6: Unused tactic linter: `(simp; ring)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Trace.lean:1057:0: automatically included section variable(s) unused in theorem `YM.measurable_kernel_apply`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Trace.lean:1077:8: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Trace.lean:1067:0: automatically included section variable(s) unused in theorem `YM.kernel_apply_bound`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Trace.lean:1083:0: automatically included section variable(s) unused in theorem `YM.integrable_kernel_mul_f`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Trace.lean:1123:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Trace.lean:1128:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Trace.lean:1128:8: Unused tactic linter: `exact ext_inner_right key` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Trace.lean:1158:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Trace.lean:1148:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: YmProof/YM_Trace.lean:1172:21: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+warning: YmProof/YM_Trace.lean:1192:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Trace.lean:1203:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: YmProof/YM_Trace.lean:1204:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: YmProof/YM_Trace.lean:1187:0: automatically included section variable(s) unused in theorem `YM.countable_of_hilbertBasis`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Trace.lean:1263:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: YmProof/YM_Trace.lean:1321:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Trace.lean:1324:52: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: YmProof/YM_Trace.lean:1324:52: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: YmProof/YM_Trace.lean:1341:0: 'YM.boltz4_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YmProof/YM_Trace.lean:1342:0: 'YM.Z4_eq_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YmProof/YM_Trace.lean:1343:0: 'YM.Z4_eq_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YmProof/YM_Trace.lean:1345:0: 'YM.Tphys_isKernelOp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YmProof/YM_Trace.lean:1346:0: 'YM.Z4_eq_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YmProof/YM_Trace.lean:1347:0: 'YM.Cyc_Kk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YmProof/YM_Trace.lean:1348:0: 'YM.trace_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YmProof/YM_Trace.lean:1349:0: 'YM.Kk_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YmProof/YM_Trace.lean:1350:0: 'YM.kernelOp_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YmProof/YM_Trace.lean:1351:0: 'YM.pow_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YmProof/YM_Trace.lean:1352:0: 'YM.countable_of_hilbertBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YmProof/YM_Trace.lean:1353:0: 'YM.trace_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YmProof/YM_Trace.lean:1354:0: 'YM.Z4_eq_Kk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YmProof/YM_Trace.lean:1355:0: 'YM.Z4_eq_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18281/18293] Ran YmProof.YM_Trace:irArts
+warning: YmProof/YM_Trace.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18282/18293] Replayed YmProof.YM_Perron
+warning: YmProof/YM_Perron.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: YmProof/YM_Perron.lean:4:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open MeasureTheory InnerProductSpace Filter Topology`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: YmProof/YM_Perron.lean:28:0: automatically included section variable(s) unused in theorem `YM.Perron.rankOne_compact`:
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Perron.lean:48:8: `ContinuousLinearMap.sum_apply` has been deprecated: Use `sum_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sum_apply` to `sum_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵u̵m̵_̵a̵p̵p̵l̵y̵s̲u̲m̲_̲a̲p̲p̲l̲y̲
+warning: YmProof/YM_Perron.lean:50:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Perron.lean:62:50: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: YmProof/YM_Perron.lean:120:8: `ContinuousLinearMap.sub_apply` has been deprecated: Use `sub_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sub_apply` to `sub_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵s̲u̲b̲_̲a̲p̲p̲l̲y̲
+warning: YmProof/YM_Perron.lean:143:24: `nnnorm_eq_zero` has been deprecated: Use `nnNorm_eq_zero` instead
+
+Hint: Replace the deprecated name:
+  nnn̵N̲orm_eq_zero
+warning: YmProof/YM_Perron.lean:201:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Perron.lean:202:8: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: YmProof/YM_Perron.lean:203:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Perron.lean:226:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Perron.lean:226:8: Unused tactic linter: `simp only [map_add, map_smul, hTψ, inner_add_left, inner_add_right, real_inner_smul_left,
+  real_inner_smul_right, hTg, hg, hψψ]` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Perron.lean:360:0: automatically included section variable(s) unused in theorem `YM.Perron.integrable_mul_Lp`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Perron.lean:366:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Perron.lean:365:24: Unused tactic linter: there are no goals left for `done`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Perron.lean:366:6: Unused tactic linter: `(simp; ring)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Perron.lean:458:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Perron.lean:421:27: Variable name `hβ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hβ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: YmProof/YM_Perron.lean:441:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Perron.lean:441:8: Unused tactic linter: `nlinarith [norm_nonneg w, norm_nonneg u, h1]` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Perron.lean:508:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: YmProof/YM_Perron.lean:512:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: YmProof/YM_Perron.lean:524:8: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Perron.lean:540:8: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: YmProof/YM_Perron.lean:695:0: 'YM.Perron.compact_of_hs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YmProof/YM_Perron.lean:696:0: 'YM.Perron.top_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YmProof/YM_Perron.lean:697:0: 'YM.Perron.gap_of_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YmProof/YM_Perron.lean:698:0: 'YM.Perron.compact_Tphys' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YmProof/YM_Perron.lean:699:0: 'YM.Perron.perron_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18283/18293] Ran YmProof.YM_Perron:irArts
+warning: YmProof/YM_Perron.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18284/18293] Replayed YmProof.YM_Dobrushin
+warning: YmProof/YM_Dobrushin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: YmProof/YM_Dobrushin.lean:4:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open MeasureTheory`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: YmProof/YM_Dobrushin.lean:76:8: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Dobrushin.lean:68:5: Variable name `hh` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hh
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: YmProof/YM_Dobrushin.lean:114:0: automatically included section variable(s) unused in theorem `YM.Dob.Ai_measurable`:
+  [Fintype ι]
+  [Nonempty X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [Nonempty X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Dobrushin.lean:114:8: `Ai_measurable` does not use the following hypothesis in its type:
+  • [Fintype ι] (#2)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: YmProof/YM_Dobrushin.lean:148:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: YmProof/YM_Dobrushin.lean:149:52: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: YmProof/YM_Dobrushin.lean:121:0: automatically included section variable(s) unused in theorem `YM.Dob.measurePreserving_update`:
+  [Nonempty X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Dobrushin.lean:182:0: automatically included section variable(s) unused in theorem `YM.Dob.Zi_pos`:
+  [Fintype ι]
+  [Nonempty X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [Nonempty X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Dobrushin.lean:182:8: `Zi_pos` does not use the following hypothesis in its type:
+  • [Fintype ι] (#2)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: YmProof/YM_Dobrushin.lean:187:0: automatically included section variable(s) unused in theorem `YM.Dob.Zt_pos`:
+  [DecidableEq ι]
+  [Nonempty X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] [Nonempty X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Dobrushin.lean:187:8: `Zt_pos` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: YmProof/YM_Dobrushin.lean:191:8: `nu_abs_le` does not use the following hypothesis in its type:
+  • [Fintype ι] (#2)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: YmProof/YM_Dobrushin.lean:195:0: automatically included section variable(s) unused in theorem `YM.Dob.nu_sub`:
+  [Fintype ι]
+  [Nonempty X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [Nonempty X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Dobrushin.lean:195:8: `nu_sub` does not use the following hypothesis in its type:
+  • [Fintype ι] (#2)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: YmProof/YM_Dobrushin.lean:200:8: `nu_const` does not use the following hypothesis in its type:
+  • [Fintype ι] (#2)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: YmProof/YM_Dobrushin.lean:204:0: automatically included section variable(s) unused in theorem `YM.Dob.Tk_update`:
+  [Fintype ι]
+  [Nonempty X]
+  [IsProbabilityMeasure ρ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [Nonempty X] [IsProbabilityMeasure ρ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Dobrushin.lean:204:8: `Tk_update` does not use the following hypothesis in its type:
+  • [Fintype ι] (#2)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: YmProof/YM_Dobrushin.lean:209:0: automatically included section variable(s) unused in theorem `YM.Dob.Tk_eq`:
+  [Fintype ι]
+  [Nonempty X]
+  [IsProbabilityMeasure ρ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [Nonempty X] [IsProbabilityMeasure ρ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Dobrushin.lean:209:8: `Tk_eq` does not use the following hypothesis in its type:
+  • [Fintype ι] (#2)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: YmProof/YM_Dobrushin.lean:213:8: `Bdd_Tk` does not use the following hypothesis in its type:
+  • [Fintype ι] (#2)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: YmProof/YM_Dobrushin.lean:245:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Dobrushin.lean:245:8: Unused tactic linter: `field_simp [(hZ U).ne']` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Dobrushin.lean:251:0: automatically included section variable(s) unused in theorem `YM.Dob.Ez_add`:
+  [DecidableEq ι]
+  [Nonempty X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] [Nonempty X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Dobrushin.lean:251:8: `Ez_add` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: YmProof/YM_Dobrushin.lean:257:0: automatically included section variable(s) unused in theorem `YM.Dob.Ez_sub`:
+  [DecidableEq ι]
+  [Nonempty X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] [Nonempty X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Dobrushin.lean:257:8: `Ez_sub` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: YmProof/YM_Dobrushin.lean:263:0: automatically included section variable(s) unused in theorem `YM.Dob.Ez_const_mul`:
+  [DecidableEq ι]
+  [Nonempty X]
+  [IsProbabilityMeasure ρ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] [Nonempty X] [IsProbabilityMeasure ρ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Dobrushin.lean:263:8: `Ez_const_mul` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: YmProof/YM_Dobrushin.lean:269:0: automatically included section variable(s) unused in theorem `YM.Dob.Ez_const`:
+  [DecidableEq ι]
+  [Nonempty X]
+  [IsProbabilityMeasure ρ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] [Nonempty X] [IsProbabilityMeasure ρ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Dobrushin.lean:269:8: `Ez_const` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: YmProof/YM_Dobrushin.lean:273:8: `mu_sub` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: YmProof/YM_Dobrushin.lean:278:8: `mu_const` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: YmProof/YM_Dobrushin.lean:283:8: `mu_abs_le` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: YmProof/YM_Dobrushin.lean:315:49: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: YmProof/YM_Dobrushin.lean:296:0: automatically included section variable(s) unused in theorem `YM.Dob.Osc_total`:
+  [MeasurableSpace X]
+  [Nonempty X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] [Nonempty X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Dobrushin.lean:310:41: This simp argument is unused:
+  Function.update_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: YmProof/YM_Dobrushin.lean:296:8: `Osc_total` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: YmProof/YM_Dobrushin.lean:339:14: This simp argument is unused:
+  Function.update_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hk, hUV k (by rw [hj]; exact hk)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: YmProof/YM_Dobrushin.lean:355:14: This simp argument is unused:
+  Function.update_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hki, hUV k hk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: YmProof/YM_Dobrushin.lean:360:14: This simp argument is unused:
+  Function.update_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: YmProof/YM_Dobrushin.lean:330:8: `Osc_Tk` does not use the following hypothesis in its type:
+  • [Fintype ι] (#2)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: YmProof/YM_Dobrushin.lean:386:28: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: YmProof/YM_Dobrushin.lean:392:22: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: YmProof/YM_Dobrushin.lean:394:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: YmProof/YM_Dobrushin.lean:401:8: `mu_const_mul` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: YmProof/YM_Dobrushin.lean:407:8: `mu_diff_bound` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: YmProof/YM_Dobrushin.lean:444:0: automatically included section variable(s) unused in theorem `YM.Dob.stepδ_nonneg`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Dobrushin.lean:444:8: `stepδ_nonneg` does not use the following hypothesis in its type:
+  • [Fintype ι] (#2)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: YmProof/YM_Dobrushin.lean:452:8: `dseq_nonneg` does not use the following hypothesis in its type:
+  • [Fintype ι] (#2)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: YmProof/YM_Dobrushin.lean:459:50: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: YmProof/YM_Dobrushin.lean:459:8: `fseq_good` does not use the following hypothesis in its type:
+  • [Fintype ι] (#2)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: YmProof/YM_Dobrushin.lean:504:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Dobrushin.lean:494:8: `dseq_add_le` does not use the following hypothesis in its type:
+  • [Fintype ι] (#2)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: YmProof/YM_Dobrushin.lean:512:0: automatically included section variable(s) unused in theorem `YM.Dob.Cm_ge`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Dobrushin.lean:512:8: `Cm_ge` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: YmProof/YM_Dobrushin.lean:523:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Dobrushin.lean:551:0: automatically included section variable(s) unused in theorem `YM.Dob.sweep_visit`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Dobrushin.lean:551:8: `sweep_visit` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: YmProof/YM_Dobrushin.lean:551:8: `sweep_visit` does not use the following hypothesis in its type:
+  • [Fintype ι] (#2)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: YmProof/YM_Dobrushin.lean:632:0: automatically included section variable(s) unused in theorem `YM.Dob.Bdd_Hlog`:
+  [Fintype ι]
+  [DecidableEq ι]
+  [Nonempty X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] [Nonempty X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Dobrushin.lean:632:8: `Bdd_Hlog` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: YmProof/YM_Dobrushin.lean:632:8: `Bdd_Hlog` does not use the following hypothesis in its type:
+  • [Fintype ι] (#2)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: YmProof/YM_Dobrushin.lean:655:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Dobrushin.lean:646:0: automatically included section variable(s) unused in theorem `YM.Dob.mu_Hlog`:
+  [DecidableEq ι]
+  [Nonempty X]
+  [IsProbabilityMeasure ρ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] [Nonempty X] [IsProbabilityMeasure ρ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Dobrushin.lean:646:8: `mu_Hlog` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: YmProof/YM_Dobrushin.lean:667:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: YmProof/YM_Dobrushin.lean:681:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: YmProof/YM_Dobrushin.lean:699:8: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Dobrushin.lean:678:12: This simp argument is unused:
+  Function.update_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: YmProof/YM_Dobrushin.lean:688:16: This simp argument is unused:
+  Function.update_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hki]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: YmProof/YM_Dobrushin.lean:713:8: `mu_add` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: YmProof/YM_Dobrushin.lean:806:52: Variable name `hf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: YmProof/YM_Dobrushin.lean:806:8: `cov_eq` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: YmProof/YM_Dobrushin.lean:825:54: Variable name `hf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: YmProof/YM_Dobrushin.lean:825:8: `cov_const` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: YmProof/YM_Dobrushin.lean:908:8: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+info: YmProof/YM_Dobrushin.lean:952:0: 'YM.Dob.dobrushin_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18285/18293] Ran YmProof.YM_Dobrushin:irArts
+warning: YmProof/YM_Dobrushin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18286/18293] Replayed YmProof.YM_Wilson_Decay
+warning: YmProof/YM_Wilson_Decay.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: YmProof/YM_Wilson_Decay.lean:4:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open MeasureTheory`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: YmProof/YM_Wilson_Decay.lean:14:50: Variable name `hm2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: YmProof/YM_Wilson_Decay.lean:53:0: automatically included section variable(s) unused in theorem `YM.Wil.avg_scale`:
+  [IsProbabilityMeasure ρ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure ρ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Wilson_Decay.lean:211:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Wilson_Decay.lean:134:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Wilson_Decay.lean:134:8: Unused tactic linter: `field_simp [hZpos.ne']` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Wilson_Decay.lean:219:21: Unused tactic linter: there are no goals left for `ring`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Wilson_Decay.lean:324:41: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: YmProof/YM_Wilson_Decay.lean:328:41: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: YmProof/YM_Wilson_Decay.lean:379:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: YmProof/YM_Wilson_Decay.lean:387:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: YmProof/YM_Wilson_Decay.lean:401:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Wilson_Decay.lean:403:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: YmProof/YM_Wilson_Decay.lean:409:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: YmProof/YM_Wilson_Decay.lean:420:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: YmProof/YM_Wilson_Decay.lean:420:24: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: YmProof/YM_Wilson_Decay.lean:422:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: YmProof/YM_Wilson_Decay.lean:422:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: YmProof/YM_Wilson_Decay.lean:429:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: YmProof/YM_Wilson_Decay.lean:429:24: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: YmProof/YM_Wilson_Decay.lean:436:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: YmProof/YM_Wilson_Decay.lean:436:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: YmProof/YM_Wilson_Decay.lean:476:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: YmProof/YM_Wilson_Decay.lean:480:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: YmProof/YM_Wilson_Decay.lean:480:39: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: YmProof/YM_Wilson_Decay.lean:481:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: YmProof/YM_Wilson_Decay.lean:481:42: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: YmProof/YM_Wilson_Decay.lean:489:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: YmProof/YM_Wilson_Decay.lean:491:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: YmProof/YM_Wilson_Decay.lean:485:39: This simp argument is unused:
+  Finset.mem_inter
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_erase]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: YmProof/YM_Wilson_Decay.lean:500:22: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Wilson_Decay.lean:500:22: Unused tactic linter: `skip` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Wilson_Decay.lean:539:79: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: YmProof/YM_Wilson_Decay.lean:526:18: This simp argument is unused:
+  Function.update_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hki, (hUV k hkj).symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: YmProof/YM_Wilson_Decay.lean:533:16: This simp argument is unused:
+  Function.update_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hki]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: YmProof/YM_Wilson_Decay.lean:537:16: This simp argument is unused:
+  Function.update_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hki]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: YmProof/YM_Wilson_Decay.lean:584:57: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Wilson_Decay.lean:584:57: Unused tactic linter: `congr` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Wilson_Decay.lean:627:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Wilson_Decay.lean:631:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Wilson_Decay.lean:630:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: YmProof/YM_Wilson_Decay.lean:680:38: Variable name `hN` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hN
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: YmProof/YM_Wilson_Decay.lean:734:0: automatically included section variable(s) unused in theorem `YM.Wil.measurable_uSlice`:
+  [NeZero L]
+  [NeZero N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] [NeZero N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Wilson_Decay.lean:776:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Wilson_Decay.lean:788:29: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: YmProof/YM_Wilson_Decay.lean:792:56: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: YmProof/YM_Wilson_Decay.lean:802:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Wilson_Decay.lean:767:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: YmProof/YM_Wilson_Decay.lean:839:0: 'YM.Wil.wilson_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YmProof/YM_Wilson_Decay.lean:840:0: 'YM.Wil.wilson_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18287/18293] Ran YmProof.YM_Wilson_Decay:irArts
+warning: YmProof/YM_Wilson_Decay.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18288/18293] Replayed YmProof.YM_Corr_Formula
+warning: YmProof/YM_Corr_Formula.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: YmProof/YM_Corr_Formula.lean:4:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open MeasureTheory`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: YmProof/YM_Corr_Formula.lean:57:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Corr_Formula.lean:88:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Corr_Formula.lean:92:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Corr_Formula.lean:67:0: automatically included section variable(s) unused in theorem `YM.Corr.kcomp_assoc`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Corr_Formula.lean:119:52: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: YmProof/YM_Corr_Formula.lean:119:52: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Corr_Formula.lean:158:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Corr_Formula.lean:172:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Corr_Formula.lean:168:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: YmProof/YM_Corr_Formula.lean:168:32: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Corr_Formula.lean:183:0: automatically included section variable(s) unused in theorem `YM.Corr.Wins_meas`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Corr_Formula.lean:195:0: automatically included section variable(s) unused in theorem `YM.Corr.Wins_bdd`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Corr_Formula.lean:202:0: automatically included section variable(s) unused in theorem `YM.Corr.Wins_succ`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Corr_Formula.lean:206:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Corr_Formula.lean:206:6: Unused tactic linter: `simp [Wins]` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Corr_Formula.lean:218:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Corr_Formula.lean:208:0: automatically included section variable(s) unused in theorem `YM.Corr.goodK_ins`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_Corr_Formula.lean:251:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Corr_Formula.lean:281:4: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Corr_Formula.lean:302:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Corr_Formula.lean:326:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Corr_Formula.lean:357:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Corr_Formula.lean:379:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_Corr_Formula.lean:398:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Corr_Formula.lean:398:6: Unused tactic linter: `(unfold Wil.muW Dob.mu Dob.Ez Dob.Zt Z4 Wil.wilsonH; rfl)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: YmProof/YM_Corr_Formula.lean:454:0: 'YM.Corr.muW_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YmProof/YM_Corr_Formula.lean:455:0: 'YM.Corr.muW_two_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YmProof/YM_Corr_Formula.lean:456:0: 'YM.Corr.muW_one_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YmProof/YM_Corr_Formula.lean:457:0: 'YM.Corr.muW_one_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18289/18293] Ran YmProof.YM_Corr_Formula:irArts
+warning: YmProof/YM_Corr_Formula.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18290/18293] Replayed YmProof.YM_Moment
+warning: YmProof/YM_Moment.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: YmProof/YM_Moment.lean:3:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open InnerProductSpace`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: YmProof/YM_Moment.lean:22:21: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+warning: YmProof/YM_Moment.lean:24:20: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+warning: YmProof/YM_Moment.lean:32:52: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+warning: YmProof/YM_Moment.lean:77:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Moment.lean:78:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Moment.lean:98:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Moment.lean:99:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_Moment.lean:77:10: Unused tactic linter: `exact (div_le_div_iff_of_pos_right hb0).2 hK'` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Moment.lean:78:10: Unused tactic linter: `(gcongr)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Moment.lean:98:10: Unused tactic linter: `exact (Nat.lt_two_pow n).le` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_Moment.lean:99:10: Unused tactic linter: `exact (Nat.lt_pow_self (by norm_num)).le` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: YmProof/YM_Moment.lean:110:0: 'YM.Moment.moment_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18291/18293] Ran YmProof.YM_Moment:irArts
+warning: YmProof/YM_Moment.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18292/18293] Built YmProof.YM_UniformGap (19s)
+warning: YmProof/YM_UniformGap.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: YmProof/YM_UniformGap.lean:6:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open MeasureTheory InnerProductSpace Filter Topology`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: YmProof/YM_UniformGap.lean:8:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: YmProof/YM_UniformGap.lean:37:16: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+warning: YmProof/YM_UniformGap.lean:37:47: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+warning: YmProof/YM_UniformGap.lean:38:6: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: YmProof/YM_UniformGap.lean:41:17: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+warning: YmProof/YM_UniformGap.lean:71:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: YmProof/YM_UniformGap.lean:104:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_UniformGap.lean:110:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_UniformGap.lean:103:21: Unused tactic linter: there are no goals left for `done`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_UniformGap.lean:104:8: Unused tactic linter: `(field_simp; ring)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_UniformGap.lean:109:21: Unused tactic linter: there are no goals left for `done`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_UniformGap.lean:110:8: Unused tactic linter: `(field_simp; ring)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_UniformGap.lean:126:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: YmProof/YM_UniformGap.lean:125:21: Unused tactic linter: there are no goals left for `done`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_UniformGap.lean:126:8: Unused tactic linter: `(field_simp; ring)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: YmProof/YM_UniformGap.lean:175:0: automatically included section variable(s) unused in theorem `YM.UG.exists_lp`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_UniformGap.lean:193:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: YmProof/YM_UniformGap.lean:238:34: `ContinuousLinearMap.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵o̲n̲e̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲s̲e̲l̲f̲
+warning: YmProof/YM_UniformGap.lean:242:21: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+warning: YmProof/YM_UniformGap.lean:263:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_UniformGap.lean:355:0: automatically included section variable(s) unused in theorem `YM.UG.goodK_mul`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_UniformGap.lean:366:0: automatically included section variable(s) unused in theorem `YM.UG.goodK_swap`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_UniformGap.lean:376:0: automatically included section variable(s) unused in theorem `YM.UG.goodK_left`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_UniformGap.lean:382:0: automatically included section variable(s) unused in theorem `YM.UG.goodK_right`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_UniformGap.lean:398:0: automatically included section variable(s) unused in theorem `YM.UG.abs_integral_le_of_bdd`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: YmProof/YM_UniformGap.lean:437:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_UniformGap.lean:534:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_UniformGap.lean:647:23: Variable name `hD` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: YmProof/YM_UniformGap.lean:740:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_UniformGap.lean:748:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: YmProof/YM_UniformGap.lean:761:15: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: YmProof/YM_UniformGap.lean:766:8: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: YmProof/YM_UniformGap.lean:778:6: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: YmProof/YM_UniformGap.lean:842:6: Unused tactic linter: `simp only [Function.comp_apply] at hlim` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: YmProof/YM_UniformGap.lean:866:0: 'YM.UG.gap_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18293/18293] Ran YmProof.YM_UniformGap:irArts
+warning: YmProof/YM_UniformGap.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18293 jobs).

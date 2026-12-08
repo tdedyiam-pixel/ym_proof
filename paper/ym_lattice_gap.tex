@@ -1,0 +1,220 @@
+% Compile with XeLaTeX (twice).
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{fontspec}
+\usepackage{booktabs,array,enumitem,fancyvrb,xcolor}
+\usepackage[colorlinks=true,urlcolor=blue!60!black,linkcolor=blue!40!black,citecolor=blue!40!black]{hyperref}
+\setmonofont{DejaVu Sans Mono}[Scale=0.82]
+\newfontfamily\thaifont{Loma}[Script=Thai]
+\DefineVerbatimEnvironment{lean}{Verbatim}{fontsize=\small,frame=leftline,framesep=8pt,xleftmargin=4pt}
+\newcommand{\code}[1]{\texttt{\detokenize{#1}}}
+\DeclareMathOperator{\SU}{SU}
+\DeclareMathOperator{\tr}{tr}
+\renewcommand{\Re}{\operatorname{Re}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\setlength{\emergencystretch}{3em}
+\title{A Lean 4 formalization of the mass gap and the area law\\ for $\SU(N)$ lattice
+Yang--Mills theory in the 't Hooft regime}
+\author{Pacharakorn Kakaew ({\thaifont พชรกร กาแก้ว})}
+\date{Draft of 8 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent We report machine-checked proofs, in Lean~4 with Mathlib, of two strong-coupling properties
+of Wilson's $\SU(N)$ lattice gauge theory in four dimensions, for every $N\ge3$, in coupling ranges
+that grow like $N^2$: a spectral gap of the gauge-projected transfer operator, uniform in the spatial
+volume, for $\beta<N^2/48$; and the Wilson-loop area law for $\beta<N^2/24$. Here $\beta=2N/g^2$.
+Both ranges were previously established on paper (Shen--Zhu--Zhu; Cao--Nissim--Sheffield), so the
+contribution is the formalization, together with an elementary coupling argument in place of
+stochastic analysis. We also formalize a conditional statement valid at any $\beta$: if the two-point
+function of a time slab of finite thickness decays uniformly in its boundary values, then the area
+law holds. Nothing here concerns the continuum limit, and this is not a solution of the Yang--Mills
+Millennium Problem.
+\end{abstract}
+
+\section{Setting}
+Take a periodic four-dimensional lattice with spatial side $L$ in three directions and a periodic
+time direction. Each oriented link $\ell$ carries $U_\ell\in\SU(N)$. The Wilson measure is
+\[
+  d\mu_\beta(U)=\frac1Z\exp\Bigl(\frac{\beta}{N}\sum_{p}\Re\tr U_p\Bigr)\prod_\ell dU_\ell ,
+\]
+where $p$ runs over plaquettes, $U_p$ is the ordered product around $p$, and $dU_\ell$ is normalized
+Haar measure. For a rectangle $C$ with sides $R$ (spatial) and $T$ (temporal) put
+$W_{R,T}=\Re\tr U_C/N$. Distances $|x-y|$ between spatial sites are periodic $\ell^1$ distances.
+
+The transfer operator \code{Tphys L β} is $P\,T_0\,P$, where $T_0$ is the one-step transfer operator on
+$L^2$ of the spatial link variables and $P$ projects onto gauge-invariant functions. The gap property
+is
+\begin{lean}
+def HasGap (T : H →L[ℝ] H) (m : ℝ) : Prop :=
+  0 < m ∧ T ≠ 0 ∧ ∃ φ : H, ∀ f : H, ⟪φ, f⟫_ℝ = 0 →
+    ⟪T f, f⟫_ℝ ≤ Real.exp (-m) * ‖T‖ * ‖f‖ ^ 2
+\end{lean}
+
+\section{Results}
+Throughout, $N\ge3$ and $\beta\ge0$ unless said otherwise.
+
+\begin{theorem}[mass gap; \code{mass_gap_SUN_N2}]\label{thm:gap}
+Let $48\beta<N^2$ and $\theta=36\beta/(N^2-12\beta)$. For every $L\ge2$ the operator
+$\mathtt{Tphys}$ has a gap of at least $m=-\log\frac{1+\theta}{2}>0$.
+\end{theorem}
+
+\begin{theorem}[area law; \code{area_law_all_loops_SUN}, \code{area_law_SUN_N2}]\label{thm:area}
+Let $24\beta<N^2$. There are $\sigma>0$ and $K$, independent of the lattice size, such that on the
+periodic $L^4$ lattice, $L\ge2$, for all time--space rectangles with $R,T\le L/2$,
+\[ \bigl|\mu_\beta(W_{R,T})\bigr|\le K\,e^{-\sigma RT}. \]
+Moreover there is $R_0$ such that, for any time extent, $R_0\le R\le L/2$ and $T$ at most the time
+extent, the bound holds with $K=N^3$.
+\end{theorem}
+
+Cut time into $M$ blocks of $k$ layers and fix the spatial links on the two boundaries of a block to
+$a$ and $b$. Let $\mathbb E_{a,b}$ be the expectation over the remaining links of the block, and
+$Q_x$ the ordered product of the $k$ temporal links above the spatial site $x$.
+
+\begin{definition}[slab condition; \code{SlabCond}]\label{def:slab}
+$\mathsf{S}(L,k,\beta,C,\rho)$ holds if for all $a$, $b$, all sites $x,y$ and all matrix indices,
+\[ \bigl|\mathbb E_{a,b}\bigl[(Q_x)_{pq}\,\overline{(Q_y)_{rs}}\bigr]\bigr|\le C\,\rho^{|x-y|}. \]
+\end{definition}
+
+\begin{theorem}[conditional area law; \code{area_law_of_thick_slab}]\label{thm:thick}
+Let $\beta$ be any real number, $k\ge1$, $C\ge0$ and $0<\rho<1$. There are $\sigma>0$ and $R_0$ such
+that whenever $\mathsf S(L,k,\beta,C,\rho)$ holds, on the lattice with time extent $Mk$, every
+rectangle that starts on a block boundary, with $R_0\le R\le L/2$ and $T=nk$, $n\le M$, satisfies
+\[ \bigl|\mu_\beta(W_{R,nk})\bigr|\le N^3 e^{-\sigma Rn}. \]
+\end{theorem}
+
+\begin{proposition}[\code{slab_condition_one_layer}]\label{prop:one}
+If $24\beta<N^2$ there are $C\ge0$ and $\rho<1$ with $\mathsf S(L,1,\beta,C,\rho)$ for all $L\ge2$.
+\end{proposition}
+
+We do not know a proof of the slab condition for any $k\ge2$ at any $\beta$ outside this range.
+Theorem~\ref{thm:thick} is a reduction, not evidence that the condition holds.
+
+\section{The statements in Lean}
+\begin{lean}
+theorem gap_and_area_SUN (Nc : ℕ) (hNc : 3 ≤ Nc) (β : ℝ) (h0 : 0 ≤ β)
+    (h1 : 48 * β < (Nc : ℝ) ^ 2) :
+    letI : YMN.Rank := ⟨Nc, hNc⟩
+    (∀ (L : ℕ) [NeZero L], 2 ≤ L →
+      YMN.HasGap (YMN.Tphys L β)
+        (-Real.log ((1 + 36 * β / ((Nc : ℝ) ^ 2 - 12 * β)) / 2))) ∧
+    (∃ σ : ℝ, 0 < σ ∧ ∃ K : ℝ, ∀ (l R T : ℕ), 1 ≤ l →
+      R ≤ (l + 1) / 2 → T ≤ (l + 1) / 2 →
+      ∀ (x : Fin 3 → Fin (l + 1)) (t₀ : Fin (l + 1)) (μ : Fin 3),
+        |YMN.Wil.muW (L := l + 1) (N := l + 1) β
+            (YMN.Bridge.wloop x t₀ μ R T)|
+          ≤ K * Real.exp (-(σ * ((R : ℝ) * T))))
+
+theorem area_law_of_thick_slab (Nc : ℕ) (hNc : 3 ≤ Nc) (κ : ℕ)
+    (β C ρ : ℝ) (C0 : 0 ≤ C) (ρ0 : 0 < ρ) (ρ1 : ρ < 1) :
+    letI : YMN.Rank := ⟨Nc, hNc⟩
+    ∃ σ : ℝ, 0 < σ ∧ ∃ R0 : ℕ, ∀ (l m R n : ℕ),
+      YMN.Thick.SlabCond l κ β C ρ →
+      R0 ≤ R → R ≤ (l + 1) / 2 → n ≤ m + 1 →
+      ∀ (x : Fin 3 → Fin (l + 1)) (j₀ : Fin (m + 1)) (μ : Fin 3),
+        |YMN.Wil.muW (L := l + 1) (N := m * (κ + 1) + κ + 1) β
+            (YMN.Bridge.wloop (m := m * (κ + 1) + κ) x
+              (YMN.Thick.ix j₀ (0 : Fin (κ + 1))) μ R (n * (κ + 1)))|
+          ≤ (Nc : ℝ) ^ 3 * Real.exp (-(σ * ((R : ℝ) * n)))
+\end{lean}
+In the Lean text $L=l+1$, $k=\kappa+1$, $M=m+1$, and \code{Wil.muW β} is the expectation under
+$\mu_\beta$. These theorems use only the axioms \code{propext}, \code{Classical.choice} and
+\code{Quot.sound}, and no \code{sorry}.
+
+\section{Proof outline}
+\paragraph{One link.} For a link variable with density proportional to $\exp(\Re\tr(HU^\ast))$ and
+$\|H\|_{\mathrm{op}}\le h<N/2$, we couple two discrete-time random walks on $\SU(N)$ by rotating the
+noise. The Casimir identity of $\mathfrak{su}(N)$ supplies a contraction rate $N/2-h$, and Gaussian
+integration by parts controls the force term. Passing to the invariant measures gives, for a
+Lipschitz function $f$,
+\[ |\mu_{H+K}f-\mu_Hf|\le\frac{\|K\|\,\mathrm{Lip}(f)}{N/2-h}. \]
+This is a hands-on form of the curvature argument; contraction of coupled walks is the idea of
+Ollivier's coarse Ricci curvature~\cite{Oll}.
+
+\paragraph{Mass gap.} In four dimensions each link lies in six plaquettes, so $h=6\beta/N$. A
+Dobrushin comparison argument for Lipschitz constants has row sum $\theta=36\beta/(N^2-12\beta)$,
+which is below $1$ exactly when $48\beta<N^2$. Exponential decay between time slices, a moment
+argument and a Stone--Weierstrass density step give Theorem~\ref{thm:gap}.
+
+\paragraph{Slab decay.} With the spatial links fixed, the temporal links of one layer form a
+three-dimensional model with nearest-neighbour interaction twisted by the fixed unitary fields
+\cite{DF}. Each site now has six neighbours instead of eighteen, so the row sum is
+$12\beta/(N^2-12\beta)$, below $1$ when $24\beta<N^2$. The bound is uniform in the fixed fields and
+in $L$ (\code{slab_mass_gap_SUN}).
+
+\paragraph{Area law.} Conditionally on the spatial links on block boundaries, different blocks are
+independent. The temporal sides of the rectangle factor over blocks, so the conditional expectation
+of the loop is a sum over matrix indices of products of block two-point functions at distance $R$.
+Bounding each factor by the slab condition and integrating over the fixed links gives
+Theorem~\ref{thm:thick}; with $k=1$ and slab decay it gives Theorem~\ref{thm:area}. A lattice
+symmetry exchanging the two sides removes the restriction $R\ge R_0$ on the $L^4$ lattice. The
+strategy is that of Durhuus and Fr\"ohlich~\cite{DF}, used with a dynamical proof of the slab decay
+by Cao, Nissim and Sheffield~\cite{CNS}. Freezing links on slab boundaries is also the basis of the
+L\"uscher--Weisz multilevel algorithm~\cite{LW}.
+
+\section{Relation to previous work}
+\paragraph{Mathematics.} A mass gap and an area law at strong coupling are classical~\cite{OS}. Shen,
+Zhu and Zhu~\cite{SZZ} obtained the mass gap in a range proportional to $N^2$, and Cao, Nissim and
+Sheffield~\cite{CNS} the area law. With $\beta_{\mathrm{theirs}}=\beta/N^2$, their conditions
+$|\beta_{\mathrm{theirs}}|<1/48$ and $<1/24$ in four dimensions are the ranges of
+Theorems~\ref{thm:gap} and~\ref{thm:area}. Their results are broader in other respects (more gauge
+groups, including $N=2$, and general dimension). See also~\cite{CNS2} for further area-law regimes.
+\emph{We claim no new coupling range.}
+
+\paragraph{Formalizations.} Several public projects formalize parts of lattice gauge theory in Lean,
+among them~\cite{LGT,CF,Sri,Eri}; others claim stronger results~\cite{Bha,Sta}. We have not audited
+them, and we make no claim of priority.
+
+\paragraph{Reused code.} The definition of the rectangular loop, and an earlier area law for
+$\beta<1/12$ used elsewhere in the repository, come from B.\,G.~Srivats' library~\cite{Sri}
+(Apache-2.0, commit 43ed001, with small changes for Lean 4.36.0).
+
+\section{Limitations}
+\begin{itemize}[leftmargin=*]
+\item Lattice spacing is fixed; there is no continuum limit.
+\item The coupling ranges do not reach weak coupling, where the continuum limit lives.
+\item The theorems of Section~2 start at $N=3$.
+\item Only time--space rectangles are treated, with the size restrictions stated.
+\item Lean checks the proofs, not whether the definitions express the intended physics. The
+definitions have not been reviewed by an expert.
+\end{itemize}
+
+\section*{Code}
+Repository: \textbf{[add link and commit hash before release]}. Lean 4 and Mathlib v4.36.0. The new
+modules are in \code{YmProof/N2/}.
+
+\section*{Use of AI}
+The proofs, the Lean code and the draft of this text were produced with substantial assistance from
+Claude (Anthropic). The author is responsible for the content.
+
+\begin{thebibliography}{99}\small
+\bibitem{OS} K.~Osterwalder, E.~Seiler, Gauge field theories on a lattice, \emph{Ann.\ Phys.}\
+\textbf{110} (1978) 440.
+\bibitem{DF} B.~Durhuus, J.~Fr\"ohlich, A connection between $\nu$-dimensional Yang--Mills theory and
+$(\nu-1)$-dimensional, non-linear $\sigma$-models, \emph{Commun.\ Math.\ Phys.}\ \textbf{75} (1980)
+103.
+\bibitem{SZZ} H.~Shen, R.~Zhu, X.~Zhu, A stochastic analysis approach to lattice Yang--Mills at strong
+coupling, \href{https://arxiv.org/abs/2204.12737}{arXiv:2204.12737}.
+\bibitem{CNS} S.~Cao, R.~Nissim, S.~Sheffield, Dynamical approach to area law for lattice
+Yang--Mills, \href{https://arxiv.org/abs/2509.04688}{arXiv:2509.04688}.
+\bibitem{CNS2} S.~Cao, R.~Nissim, S.~Sheffield, Expanded regimes of area law for lattice Yang--Mills
+theories, \href{https://arxiv.org/abs/2505.16585}{arXiv:2505.16585}.
+\bibitem{LW} M.~L\"uscher, P.~Weisz, Locality and exponential error reduction in numerical lattice
+gauge theory, \href{https://arxiv.org/abs/hep-lat/0108014}{arXiv:hep-lat/0108014}.
+\bibitem{Oll} Y.~Ollivier, Ricci curvature of Markov chains on metric spaces, \emph{J.\ Funct.\
+Anal.}\ \textbf{256} (2009) 810.
+\bibitem{LGT} mrdouglasny, LGT, \url{https://reservoir.lean-lang.org/@mrdouglasny/LGT}.
+\bibitem{CF} consensusframework, \url{https://github.com/consensusframework/yang-mills-mass-gap}.
+\bibitem{Sri} B.\,G.~Srivats, \url{https://github.com/bharathsrivats/fisher-lorentz-formalization}.
+\bibitem{Eri} L.~Eriksson, \url{https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME}.
+\bibitem{Bha} D.~Bhattacharjee et al., \url{https://zenodo.org/records/23889462}.
+\bibitem{Sta} D.~Stapleton, 4D $\SU(3)$ lattice Yang--Mills mass gap and Wilson area law, Zenodo
+preprint, 2026.
+\end{thebibliography}
+\end{document}
