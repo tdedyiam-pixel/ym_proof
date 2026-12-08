@@ -1,13 +1,42 @@
 # ym_proof
 
-## GitHub configuration
+Lean 4 formalization of statements about SU(N) lattice Yang–Mills theory with the Wilson action
+(Mathlib v4.36.0). The paper is in [`paper/ym_lattice_gap.pdf`](paper/ym_lattice_gap.pdf).
 
-To set up your new GitHub repository, follow these steps:
+## Main statements (N ≥ 3, four dimensions, weight exp((β/N) Re tr U_p))
 
-* Under your repository name, click **Settings**.
-* In the **Actions** section of the sidebar, click "General".
-* Check the box **Allow GitHub Actions to create and approve pull requests**.
-* Click the **Pages** section of the settings sidebar.
-* In the **Source** dropdown menu, select "GitHub Actions".
+| Statement | Range | Lean name |
+|---|---|---|
+| Mass gap of the transfer operator, uniform in the lattice size | 0 ≤ 48β < N² | `mass_gap_SUN_N2` |
+| Area law for time–space rectangles | 0 ≤ 24β < N² | `area_law_all_loops_SUN` |
+| Area law, conditional on a thick-slab estimate | any β | `area_law_of_thick_slab` |
 
-After following the steps above, you can remove this section from the README file.
+The exact hypotheses are in the paper and in the Lean files under `YmProof/N2/`.
+
+## What this is not
+
+- The lattice spacing is fixed. There is no continuum limit, and this is **not** a solution of the
+  Clay Millennium problem.
+- The coupling ranges are not new (compare Shen–Zhu–Zhu and Cao–Nissim–Sheffield).
+- The thick-slab condition is not proved outside the range above.
+- Lean checks the proofs, not whether the definitions express the intended physics. The definitions
+  have not been reviewed by an expert.
+
+## Build
+
+```
+lake exe cache get
+lake build YmProof.N2.YM_Thick
+```
+
+`YM_Thick` imports the modules behind the three statements above.
+
+## Third-party code
+
+- `Confinement/`: by Bharath G. Srivats, Apache-2.0. See `Confinement/NOTICE.md`.
+- `YmProof/External/OpenAIYM/`: Apache-2.0. See its `LICENSE` and `NOTICE`.
+
+## Use of AI
+
+The proofs, the code and the paper draft were produced with substantial assistance from Claude
+(Anthropic).
