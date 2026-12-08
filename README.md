@@ -1,5 +1,7 @@
 # ym_proof
 
+**DOI:** [10.5281/zenodo.24972791](https://doi.org/10.5281/zenodo.24972791) (preprint and code on Zenodo)
+
 Lean 4 formalization of statements about SU(N) lattice Yang–Mills theory with the Wilson action
 (Mathlib v4.36.0). The paper is in [`paper/ym_lattice_gap.pdf`](paper/ym_lattice_gap.pdf).
 
